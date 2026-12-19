@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme only; the look comes from Compose. Dark sky color avoids a white flash on launch. -->
+    <style name="Theme.Convert" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+    <color name="window_bg">#FF0B1630</color>
+</resources>
